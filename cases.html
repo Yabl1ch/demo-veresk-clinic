@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Клинические случаи — Вереск</title>
+  <meta name="description" content="Четыре разбора лечения с этапами, сроками и ориентировочной стоимостью по прайсу. Учебные демонстрационные описания.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Spectral:ital,wght@0,500;0,600;1,400&display=swap">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+  <a class="skip-link visually-hidden" href="#main-content">Перейти к содержанию</a>
+
+  <header class="clinic-bar">
+    <div class="page-shell clinic-bar__inner">
+      <a class="clinic-bar__brand" href="index.html">
+        <span class="clinic-bar__mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M12 4v16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M12 8.5c-2.6-.4-4.3-1.8-4.7-4 2.6.4 4.3 1.8 4.7 4Z" fill="#a8beaf"/>
+            <path d="M12 12c2.6-.4 4.3-1.8 4.7-4-2.6.4-4.3 1.8-4.7 4Z" fill="#ece7dc"/>
+            <path d="M12 15.8c-2.8-.4-4.6-1.9-5-4.2 2.8.4 4.6 1.9 5 4.2Z" fill="#c7a982"/>
+          </svg>
+        </span>
+        <span>
+          <span class="clinic-bar__wordmark">Вереск</span>
+          <span class="clinic-bar__sub">Стоматология · демо</span>
+        </span>
+      </a>
+
+      <nav class="clinic-bar__nav" id="primary-nav" aria-label="Основная навигация">
+        <a class="clinic-bar__link" href="index.html">Клиника</a>
+        <a class="clinic-bar__link" href="directions.html">Направления</a>
+        <a class="clinic-bar__link" href="prices.html">Прайс-лист</a>
+        <a class="clinic-bar__link" href="doctors.html">Врачи</a>
+        <a class="clinic-bar__link clinic-bar__link--active" href="cases.html" aria-current="page">Случаи</a>
+        <a class="clinic-bar__link" href="visit.html">Визит</a>
+      </nav>
+
+      <div class="clinic-bar__actions">
+        <a class="clinic-bar__phone" href="tel:+78126402814">+7 (812) 640-28-14</a>
+        <a class="clinic-bar__book" href="index.html#appointment">Выбрать время</a>
+        <button class="clinic-bar__toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Открыть меню">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="folio-lead" id="archive-lead">
+      <div class="page-shell">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+          <a href="index.html">Клиника</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Клинические случаи</span>
+        </nav>
+        <div class="folio-lead__grid">
+          <h1 class="folio-lead__title">Разборы случаев</h1>
+          <p class="folio-lead__aside">Вместо рекламных коллажей «до и&nbsp;после» показываем логику работы: исходная жалоба, последовательность визитов, срок и&nbsp;честная сумма по&nbsp;прайсу. Все примеры ниже — учебные демо-сценарии.</p>
+        </div>
+      </div>
+    </section>
+
+    <article class="case-entry" id="case-01">
+      <div class="page-shell case-entry__grid reveal-item">
+        <div>
+          <p class="case-entry__index">Запись 01 · Эндодонтия</p>
+          <h2 class="case-entry__title">Сохранение нижнего моляра после старой пломбировки</h2>
+          <dl class="case-entry__facts">
+            <div class="case-entry__fact">
+              <dt>Жалоба</dt>
+              <dd>Ноющая боль при накусывании, очаг воспаления на контрольном КТ.</dd>
+            </div>
+            <div class="case-entry__fact">
+              <dt>Срок</dt>
+              <dd class="mono-code">3 визита · 4 недели</dd>
+            </div>
+            <div class="case-entry__fact">
+              <dt>Ориентир по прайсу</dt>
+              <dd class="mono-code">61&nbsp;200&nbsp;₽ (каналы + культя + коронка)</dd>
+            </div>
+          </dl>
+        </div>
+        <div>
+          <p class="section-lead" style="margin-top: 0;">В&nbsp;другой клинике рекомендовали удаление из-за непройденного дополнительного канала. После анализа томограммы решили перелечивать зуб под микроскопом с&nbsp;контролем стенок.</p>
+          <ol class="case-timeline">
+            <li class="case-timeline__item">
+              <span class="case-timeline__step">Визит 1</span>
+              <div>
+                <h3 class="case-timeline__heading">Диагностика и распломбировка</h3>
+                <p class="case-timeline__text">Снятие старой пломбы, очистка каналов под увеличением 20×, поиск пропущенного мезиального хода, временная лечебная повязка.</p>
+              </div>
+            </li>
+            <li class="case-timeline__item">
+              <span class="case-timeline__step">Визит 2</span>
+              <div>
+                <h3 class="case-timeline__heading">Пломбирование и восстановление культи</h3>
+                <p class="case-timeline__text">Контрольный снимок, герметичное закрытие каналов гуттаперчей и&nbsp;сборка опоры из&nbsp;стекловолокна.</p>
+              </div>
+            </li>
+            <li class="case-timeline__item">
+              <span class="case-timeline__step">Визит 3</span>
+              <div>
+                <h3 class="case-timeline__heading">Фиксация циркониевой коронки</h3>
+                <p class="case-timeline__text">Примерка контакта прикуса, постоянная фиксация коронки и&nbsp;рекомендации по&nbsp;чистке межзубной зоны.</p>
+              </div>
+            </li>
+          </ol>
+          <figure class="case-entry__media">
+            <img class="case-entry__img" src="assets/img/microscope-detail.jpg" width="1152" height="864" alt="Операционный микроскоп и стерильный лоток с инструментами для эндодонтии" loading="lazy">
+          </figure>
+        </div>
+      </div>
+    </article>
+
+    <article class="case-entry case-entry--tinted" id="case-02">
+      <div class="page-shell case-entry__grid reveal-item">
+        <div>
+          <p class="case-entry__index">Запись 02 · Имплантация</p>
+          <h2 class="case-entry__title">Восстановление отсутствующего шестого зуба по шаблону</h2>
+          <dl class="case-entry__facts">
+            <div class="case-entry__fact">
+              <dt>Жалоба</dt>
+              <dd>Потеря жевательного зуба два года назад, лёгкий наклон соседнего.</dd>
+            </div>
+            <div class="case-entry__fact">
+              <dt>Срок</dt>
+              <dd class="mono-code">4 месяца с приживлением</dd>
+            </div>
+            <div class="case-entry__fact">
+              <dt>Ориентир по прайсу</dt>
+              <dd class="mono-code">89&nbsp;400&nbsp;₽ (КТ + имплантат + коронка)</dd>
+            </div>
+          </dl>
+        </div>
+        <div>
+          <p class="section-lead" style="margin-top: 0;">Составили совместный план хирурга и&nbsp;ортопеда. Объём кости оказался достаточным для установки без синус-лифтинга, что сократило бюджет и&nbsp;период восстановления.</p>
+          <ol class="case-timeline">
+            <li class="case-timeline__item">
+              <span class="case-timeline__step">Неделя 1</span>
+              <div>
+                <h3 class="case-timeline__heading">КТ и печать навигационного шаблона</h3>
+                <p class="case-timeline__text">Совмещение 3D-скана и&nbsp;томограммы для точного угла установки имплантата под будущую жевательную ось.</p>
+              </div>
+            </li>
+            <li class="case-timeline__item">
+              <span class="case-timeline__step">Неделя 2</span>
+              <div>
+                <h3 class="case-timeline__heading">Хирургический этап</h3>
+                <p class="case-timeline__text">Установка имплантата за&nbsp;55 минут под местной анестезией, контроль прицельным снимком, памятка на&nbsp;первые три дня.</p>
+              </div>
+            </li>
+            <li class="case-timeline__item">
+              <span class="case-timeline__step">Месяц 4</span>
+              <div>
+                <h3 class="case-timeline__heading">Оптический слепок и коронка</h3>
+                <p class="case-timeline__text">Оценка стабильности имплантата, сканирование и&nbsp;винтовая фиксация коронки из&nbsp;диоксида циркония.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </article>
+
+    <article class="case-entry" id="case-03">
+      <div class="page-shell case-entry__grid reveal-item">
+        <div>
+          <p class="case-entry__index">Запись 03 · Ортодонтия</p>
+          <h2 class="case-entry__title">Выравнивание передней группы и подготовка к виниру</h2>
+          <dl class="case-entry__facts">
+            <div class="case-entry__fact">
+              <dt>Жалоба</dt>
+              <dd>Скученность нижних резцов и скол режущего края верхнего зуба.</dd>
+            </div>
+            <div class="case-entry__fact">
+              <dt>Срок</dt>
+              <dd class="mono-code">11 месяцев</dd>
+            </div>
+            <div class="case-entry__fact">
+              <dt>Ориентир по прайсу</dt>
+              <dd class="mono-code">диагностика 8&nbsp;900&nbsp;₽ + поэтапные визиты</dd>
+            </div>
+          </dl>
+        </div>
+        <div>
+          <p class="section-lead" style="margin-top: 0;">Отказ от&nbsp;установки винира «поверх скученности» позволил избежать глубокого препарирования эмали. После выравнивания рядов выполнили одну тонкую реставрацию вместо четырёх.</p>
+          <ol class="case-timeline">
+            <li class="case-timeline__item">
+              <span class="case-timeline__step">Старт</span>
+              <div>
+                <h3 class="case-timeline__heading">Диагностический пакет</h3>
+                <p class="case-timeline__text">Фотопротокол, сканы обеих челюстей и&nbsp;расчёт свободного места без удаления здоровых премоляров.</p>
+              </div>
+            </li>
+            <li class="case-timeline__item">
+              <span class="case-timeline__step">Мес. 2–10</span>
+              <div>
+                <h3 class="case-timeline__heading">Плановые контрольные осмотры</h3>
+                <p class="case-timeline__text">Встречи раз в&nbsp;шесть недель и&nbsp;щадящая гигиена каждые четыре месяца для защиты эмали.</p>
+              </div>
+            </li>
+            <li class="case-timeline__item">
+              <span class="case-timeline__step">Месяц 11</span>
+              <div>
+                <h3 class="case-timeline__heading">Ретенция и точечная эстетика</h3>
+                <p class="case-timeline__text">Ретейнеры, ночные капы и&nbsp;композитная реставрация режущего края при естественном освещении.</p>
+              </div>
+            </li>
+          </ol>
+          <figure class="case-entry__media">
+            <img class="case-entry__img" src="assets/img/cabinet-daylight.jpg" width="1248" height="832" alt="Кабинет с естественным светом из окна для подбора оттенка эмали" loading="lazy">
+          </figure>
+        </div>
+      </div>
+    </article>
+
+    <article class="case-entry case-entry--tinted" id="case-04">
+      <div class="page-shell case-entry__grid reveal-item">
+        <div>
+          <p class="case-entry__index">Запись 04 · Детский приём</p>
+          <h2 class="case-entry__title">Адаптация ребёнка шести лет после негативного опыта</h2>
+          <dl class="case-entry__facts">
+            <div class="case-entry__fact">
+              <dt>Жалоба</dt>
+              <dd>Страх кресла и начальный кариес на двух молочных молярах.</dd>
+            </div>
+            <div class="case-entry__fact">
+              <dt>Срок</dt>
+              <dd class="mono-code">3 короткие встречи · 3 недели</dd>
+            </div>
+            <div class="case-entry__fact">
+              <dt>Ориентир по прайсу</dt>
+              <dd class="mono-code">15&nbsp;600&nbsp;₽</dd>
+            </div>
+          </dl>
+        </div>
+        <div>
+          <p class="section-lead" style="margin-top: 0;">Не&nbsp;начинали лечение в&nbsp;первый день. Знакомство прошло без инструментов с&nbsp;наконечниками: ребёнок сам попробовал воздушный пистолет и&nbsp;выбрал цвет будущей пломбы.</p>
+          <ol class="case-timeline">
+            <li class="case-timeline__item">
+              <span class="case-timeline__step">Встреча 1</span>
+              <div>
+                <h3 class="case-timeline__heading">Знакомство и индикация налёта</h3>
+                <p class="case-timeline__text">Осмотр с&nbsp;зеркалом, обучение чистке перед зеркалом и&nbsp;спокойный уход домой без неприятных ощущений.</p>
+              </div>
+            </li>
+            <li class="case-timeline__item">
+              <span class="case-timeline__step">Встречи 2–3</span>
+              <div>
+                <h3 class="case-timeline__heading">Бережное лечение по одному зубу</h3>
+                <p class="case-timeline__text">Короткие приёмы по&nbsp;40 минут с&nbsp;перерывами и&nbsp;поддержкой родителей рядом с&nbsp;креслом.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </article>
+
+    <section class="booking-strip" id="case-notes">
+      <div class="page-shell booking-strip__inner reveal-item">
+        <div>
+          <h2 class="booking-strip__title">Есть снимок или спорный план из другой клиники?</h2>
+          <p class="booking-strip__note">Приходите на второе мнение: разберём КТ за час и честно скажем, что срочно, а что подождёт.</p>
+        </div>
+        <a class="btn-primary" href="index.html#appointment">Записаться на разбор</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="clinic-footer">
+    <div class="page-shell">
+      <div class="clinic-footer__grid">
+        <div>
+          <p class="clinic-footer__wordmark">Вереск</p>
+          <p class="clinic-footer__desc">Частная стоматологическая клиника в&nbsp;светлой редакционной эстетике. Вымышленный бренд, собранный для демонстрации архитектуры, типографики и&nbsp;интерактивных сценариев.</p>
+        </div>
+        <div>
+          <h2 class="clinic-footer__heading">Разделы</h2>
+          <ul class="clinic-footer__list">
+            <li><a class="clinic-footer__link" href="index.html">Главная</a></li>
+            <li><a class="clinic-footer__link" href="directions.html">Направления</a></li>
+            <li><a class="clinic-footer__link" href="prices.html">Прайс-лист и смета</a></li>
+            <li><a class="clinic-footer__link" href="doctors.html">Команда врачей</a></li>
+            <li><a class="clinic-footer__link" href="cases.html">Клинические случаи</a></li>
+            <li><a class="clinic-footer__link" href="visit.html">Первый визит</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="clinic-footer__heading">Направления</h2>
+          <ul class="clinic-footer__list">
+            <li><a class="clinic-footer__link" href="directions.html#microscope-care">Терапия под микроскопом</a></li>
+            <li><a class="clinic-footer__link" href="directions.html#implants-prosthetics">Имплантация</a></li>
+            <li><a class="clinic-footer__link" href="directions.html#orthodontics">Ортодонтия</a></li>
+            <li><a class="clinic-footer__link" href="directions.html#hygiene-prevention">Гигиена</a></li>
+            <li><a class="clinic-footer__link" href="directions.html#pediatric-care">Детский приём</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="clinic-footer__heading">Контакты (демо)</h2>
+          <p class="clinic-footer__meta">Санкт-Петербург<br>Вересковый переулок, д.&nbsp;8<br><a class="clinic-footer__link" href="tel:+78126402814">+7 (812) 640-28-14</a><br><a class="clinic-footer__link" href="mailto:hello@veresk-demo.ru">hello@veresk-demo.ru</a><br>Пн–Сб, 09:00–20:30</p>
+        </div>
+      </div>
+
+      <div class="clinic-footer__bottom">
+        <p class="clinic-footer__disclaimer">Демонстрационный макет для портфолио — Yabl1ch Studio. Все имена, контакты, адреса и реквизиты вымышлены.</p>
+        <p class="clinic-footer__copy">© 2026 Вереск · Yabl1ch Studio</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/vendor/lenis.min.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
+</body>
+</html>

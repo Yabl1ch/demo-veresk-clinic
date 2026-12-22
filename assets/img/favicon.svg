@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Вереск">
+  <rect width="64" height="64" rx="14" fill="#1c2a26"/>
+  <path d="M32 14v36" stroke="#ece7dc" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M32 23c-6-1-10-4-11-9 6 1 10 4 11 9Z" fill="#7c9888"/>
+  <path d="M32 29c6-1 10-4 11-9-6 1-10 4-11 9Z" fill="#ece7dc"/>
+  <path d="M32 36c-7-1-11-4-12-10 6 1 10 4 12 10Z" fill="#b4946c"/>
+  <path d="M32 42c7-1 11-4 12-10-6 1-10 4-12 10Z" fill="#7c9888"/>
+</svg>

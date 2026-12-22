@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Команда врачей — Вереск</title>
+  <meta name="description" content="Шесть специалистов стоматологии Вереск с фильтром по профилю, стажем и открытым расписанием записи. Демонстрационные вымышленные профили.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Spectral:ital,wght@0,500;0,600;1,400&display=swap">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+  <a class="skip-link visually-hidden" href="#main-content">Перейти к содержанию</a>
+
+  <header class="clinic-bar">
+    <div class="page-shell clinic-bar__inner">
+      <a class="clinic-bar__brand" href="index.html">
+        <span class="clinic-bar__mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M12 4v16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M12 8.5c-2.6-.4-4.3-1.8-4.7-4 2.6.4 4.3 1.8 4.7 4Z" fill="#a8beaf"/>
+            <path d="M12 12c2.6-.4 4.3-1.8 4.7-4-2.6.4-4.3 1.8-4.7 4Z" fill="#ece7dc"/>
+            <path d="M12 15.8c-2.8-.4-4.6-1.9-5-4.2 2.8.4 4.6 1.9 5 4.2Z" fill="#c7a982"/>
+          </svg>
+        </span>
+        <span>
+          <span class="clinic-bar__wordmark">Вереск</span>
+          <span class="clinic-bar__sub">Стоматология · демо</span>
+        </span>
+      </a>
+
+      <nav class="clinic-bar__nav" id="primary-nav" aria-label="Основная навигация">
+        <a class="clinic-bar__link" href="index.html">Клиника</a>
+        <a class="clinic-bar__link" href="directions.html">Направления</a>
+        <a class="clinic-bar__link" href="prices.html">Прайс-лист</a>
+        <a class="clinic-bar__link clinic-bar__link--active" href="doctors.html" aria-current="page">Врачи</a>
+        <a class="clinic-bar__link" href="cases.html">Случаи</a>
+        <a class="clinic-bar__link" href="visit.html">Визит</a>
+      </nav>
+
+      <div class="clinic-bar__actions">
+        <a class="clinic-bar__phone" href="tel:+78126402814">+7 (812) 640-28-14</a>
+        <a class="clinic-bar__book" href="index.html#appointment">Выбрать время</a>
+        <button class="clinic-bar__toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Открыть меню">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="folio-lead" id="team-lead">
+      <div class="page-shell">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+          <a href="index.html">Клиника</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Врачи</span>
+        </nav>
+        <div class="folio-lead__grid">
+          <h1 class="folio-lead__title">Команда врачей</h1>
+          <p class="folio-lead__aside">У&nbsp;каждого врача узкий клинический фокус. Все имена, биографии и&nbsp;портреты на&nbsp;этой демо-странице подобраны для показа макета портфолио.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="clinicians" id="specialists-index" style="padding-top: clamp(24px, 3vw, 34px);">
+      <div class="page-shell">
+        <div class="filter-bar" style="margin-bottom: 28px;">
+          <div class="filter-pills" role="group" aria-label="Фильтр врачей по специализации">
+            <button class="filter-pill" type="button" data-specialty="all" aria-pressed="true">Все врачи</button>
+            <button class="filter-pill" type="button" data-specialty="therapy" aria-pressed="false">Терапия</button>
+            <button class="filter-pill" type="button" data-specialty="surgery" aria-pressed="false">Хирургия</button>
+            <button class="filter-pill" type="button" data-specialty="ortho" aria-pressed="false">Ортодонтия</button>
+            <button class="filter-pill" type="button" data-specialty="prosthetics" aria-pressed="false">Ортопедия</button>
+            <button class="filter-pill" type="button" data-specialty="hygiene" aria-pressed="false">Гигиена</button>
+            <button class="filter-pill" type="button" data-specialty="pediatric" aria-pressed="false">Детский приём</button>
+          </div>
+          <p class="filter-count" id="doctors-count" aria-live="polite">Показано специалистов: 6</p>
+        </div>
+
+        <div class="clinicians__grid">
+          <article class="doctor-plate reveal-item" id="doctor-sorokina" data-specialty="therapy">
+            <div class="doctor-plate__top">
+              <img class="doctor-plate__avatar" src="assets/img/doctor-sorokina.jpg" width="72" height="72" alt="Елена Сорокина — главный врач, терапевт-эндодонтист" loading="lazy">
+              <span class="doctor-plate__exp">Стаж 14 лет<br>Вт · Чт · Сб</span>
+            </div>
+            <h2 class="doctor-plate__name">Елена Сорокина</h2>
+            <p class="doctor-plate__role">Главный врач, терапевт-эндодонтист</p>
+            <p class="doctor-plate__bio">Перелечивает сложные корневые каналы под операционным микроскопом. Разбирает спорные снимки КТ на&nbsp;совместных консилиумах с&nbsp;хирургом и&nbsp;ортопедом.</p>
+            <div class="doctor-plate__meta">
+              <p class="doctor-plate__days">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>
+                Ближайшее: Чт 11:30 · Сб 10:00
+              </p>
+              <div class="doctor-plate__actions">
+                <button class="btn-primary" type="button" data-open-schedule data-doctor-name="Елена Сорокина" data-doctor-role="Главный врач, терапевт-эндодонтист" data-slots="Чт, 11:30|Чт, 15:00|Сб, 10:00|Сб, 13:30|Вт, 09:30|Вт, 17:00">Выбрать время</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="doctor-plate reveal-item" id="doctor-kravets" data-specialty="surgery" data-stagger="50">
+            <div class="doctor-plate__top">
+              <img class="doctor-plate__avatar" src="assets/img/doctor-kravets.jpg" width="72" height="72" alt="Дмитрий Кравец — хирург-имплантолог" loading="lazy">
+              <span class="doctor-plate__exp">Стаж 11 лет<br>Пн · Ср · Пт</span>
+            </div>
+            <h2 class="doctor-plate__name">Дмитрий Кравец</h2>
+            <p class="doctor-plate__role">Хирург-имплантолог</p>
+            <p class="doctor-plate__bio">Работает с&nbsp;цифровыми хирургическими шаблонами, закрытым синус-лифтингом и&nbsp;бережным удалением зубов мудрости с&nbsp;сохранением костной ткани.</p>
+            <div class="doctor-plate__meta">
+              <p class="doctor-plate__days">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>
+                Ближайшее: Пт 15:00 · Пн 10:30
+              </p>
+              <div class="doctor-plate__actions">
+                <button class="btn-primary" type="button" data-open-schedule data-doctor-name="Дмитрий Кравец" data-doctor-role="Хирург-имплантолог" data-slots="Пт, 15:00|Пт, 18:00|Пн, 10:30|Пн, 14:00|Ср, 11:00|Ср, 16:30">Выбрать время</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="doctor-plate reveal-item" id="doctor-belova" data-specialty="ortho" data-stagger="100">
+            <div class="doctor-plate__top">
+              <img class="doctor-plate__avatar" src="assets/img/doctor-belova.jpg" width="72" height="72" alt="Марина Белова — врач-ортодонт" loading="lazy">
+              <span class="doctor-plate__exp">Стаж 9 лет<br>Вт · Ср · Пт</span>
+            </div>
+            <h2 class="doctor-plate__name">Марина Белова</h2>
+            <p class="doctor-plate__role">Врач-ортодонт</p>
+            <p class="doctor-plate__bio">Планирует лечение на&nbsp;элайнерах и&nbsp;самолигирующих брекетах, готовит прикус к&nbsp;имплантации и&nbsp;следит за&nbsp;работой височно-нижнечелюстного сустава.</p>
+            <div class="doctor-plate__meta">
+              <p class="doctor-plate__days">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>
+                Ближайшее: Вт 17:15 · Ср 14:00
+              </p>
+              <div class="doctor-plate__actions">
+                <button class="btn-primary" type="button" data-open-schedule data-doctor-name="Марина Белова" data-doctor-role="Врач-ортодонт" data-slots="Вт, 17:15|Ср, 14:00|Ср, 18:15|Пт, 09:30|Пт, 12:30|Пт, 16:00">Выбрать время</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="doctor-plate reveal-item" id="doctor-lebedev" data-specialty="prosthetics">
+            <div class="doctor-plate__top">
+              <img class="doctor-plate__avatar" src="assets/img/doctor-lebedev.jpg" width="72" height="72" alt="Андрей Лебедев — стоматолог-ортопед" loading="lazy">
+              <span class="doctor-plate__exp">Стаж 12 лет<br>Пн · Чт · Сб</span>
+            </div>
+            <h2 class="doctor-plate__name">Андрей Лебедев</h2>
+            <p class="doctor-plate__role">Стоматолог-ортопед</p>
+            <p class="doctor-plate__bio">Восстанавливает зубы керамическими винирами и&nbsp;коронками из&nbsp;диоксида циркония. Проводит примерку макета до&nbsp;начала обточки тканей.</p>
+            <div class="doctor-plate__meta">
+              <p class="doctor-plate__days">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>
+                Ближайшее: Пн 13:00 · Чт 16:30
+              </p>
+              <div class="doctor-plate__actions">
+                <button class="btn-primary" type="button" data-open-schedule data-doctor-name="Андрей Лебедев" data-doctor-role="Стоматолог-ортопед" data-slots="Пн, 13:00|Пн, 17:30|Чт, 16:30|Чт, 19:00|Сб, 11:30|Сб, 14:30">Выбрать время</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="doctor-plate reveal-item" id="doctor-tikhonova" data-specialty="hygiene" data-stagger="50">
+            <div class="doctor-plate__top">
+              <img class="doctor-plate__avatar" src="assets/img/doctor-tikhonova.jpg" width="72" height="72" alt="Ольга Тихонова — гигиенист-пародонтолог" loading="lazy">
+              <span class="doctor-plate__exp">Стаж 7 лет<br>Пн · Вт · Чт · Пт</span>
+            </div>
+            <h2 class="doctor-plate__name">Ольга Тихонова</h2>
+            <p class="doctor-plate__role">Гигиенист-пародонтолог</p>
+            <p class="doctor-plate__bio">Выполняет щадящую гигиену тёплым раствором на&nbsp;основе эритритола, ведёт пациентов с&nbsp;имплантатами и&nbsp;обучает точному подбору ёршиков.</p>
+            <div class="doctor-plate__meta">
+              <p class="doctor-plate__days">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>
+                Ближайшее: Вт 10:00 · Чт 09:30
+              </p>
+              <div class="doctor-plate__actions">
+                <button class="btn-primary" type="button" data-open-schedule data-doctor-name="Ольга Тихонова" data-doctor-role="Гигиенист-пародонтолог" data-slots="Вт, 10:00|Вт, 14:00|Чт, 09:30|Чт, 13:00|Пт, 11:30|Пт, 17:00">Выбрать время</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="doctor-plate reveal-item" id="doctor-gromova" data-specialty="pediatric" data-stagger="100">
+            <div class="doctor-plate__top">
+              <img class="doctor-plate__avatar" src="assets/img/doctor-gromova.jpg" width="72" height="72" alt="Наталья Громова — детский стоматолог" loading="lazy">
+              <span class="doctor-plate__exp">Стаж 8 лет<br>Ср · Чт · Сб</span>
+            </div>
+            <h2 class="doctor-plate__name">Наталья Громова</h2>
+            <p class="doctor-plate__role">Детский стоматолог</p>
+            <p class="doctor-plate__bio">Проводит адаптационные встречи для детей от&nbsp;трёх лет, герметизацию фиссур и&nbsp;аккуратное лечение молочных зубов без давления.</p>
+            <div class="doctor-plate__meta">
+              <p class="doctor-plate__days">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>
+                Ближайшее: Ср 15:30 · Сб 12:00
+              </p>
+              <div class="doctor-plate__actions">
+                <button class="btn-primary" type="button" data-open-schedule data-doctor-name="Наталья Громова" data-doctor-role="Детский стоматолог" data-slots="Ср, 15:30|Ср, 17:30|Чт, 14:30|Чт, 17:00|Сб, 12:00|Сб, 15:30">Выбрать время</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking-strip" id="consultation-order">
+      <div class="page-shell booking-strip__inner reveal-item">
+        <div>
+          <h2 class="booking-strip__title">Не уверены, к какому врачу записаться?</h2>
+          <p class="booking-strip__note">Начните с часовой диагностики: снимок КТ и разбор ситуации покажут нужный порядок шагов.</p>
+        </div>
+        <a class="btn-secondary" href="index.html#appointment">Открыть общую форму записи</a>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="schedule-dialog" id="schedule-dialog" closedby="any" aria-labelledby="schedule-dialog-title">
+    <div class="schedule-dialog__head">
+      <div>
+        <h2 class="schedule-dialog__title" id="schedule-dialog-title">Расписание врача</h2>
+        <p class="schedule-dialog__role" id="schedule-dialog-role"></p>
+      </div>
+      <form method="dialog">
+        <button class="schedule-dialog__close" type="submit" aria-label="Закрыть расписание">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18"/>
+          </svg>
+        </button>
+      </form>
+    </div>
+    <div class="schedule-dialog__body">
+      <p class="form-label" style="margin: 0;">Свободные окна на ближайшую неделю</p>
+      <div class="slot-grid" id="dialog-slots"></div>
+      <form id="dialog-booking-form" action="#schedule-dialog" method="post" novalidate>
+        <input type="hidden" id="dialog-doctor-name" name="doctor_name" value="">
+        <input type="hidden" id="dialog-selected-slot" name="selected_slot" value="">
+        <div class="form-grid" style="grid-template-columns: minmax(0, 1fr); gap: 14px;">
+          <div class="form-field">
+            <label class="form-label" for="dialog-patient-name">Ваше имя</label>
+            <input class="form-input" id="dialog-patient-name" name="patient_name" type="text" autocomplete="name" required autofocus>
+          </div>
+          <div class="form-field">
+            <label class="form-label" for="dialog-patient-phone">Телефон для подтверждения</label>
+            <input class="form-input" id="dialog-patient-phone" name="patient_phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" required>
+          </div>
+        </div>
+        <div class="form-actions" style="margin-top: 18px;">
+          <button class="btn-primary" type="submit">Подтвердить демо-запись</button>
+        </div>
+        <p class="form-status" id="dialog-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </dialog>
+
+  <footer class="clinic-footer">
+    <div class="page-shell">
+      <div class="clinic-footer__grid">
+        <div>
+          <p class="clinic-footer__wordmark">Вереск</p>
+          <p class="clinic-footer__desc">Частная стоматологическая клиника в&nbsp;светлой редакционной эстетике. Вымышленный бренд, собранный для демонстрации архитектуры, типографики и&nbsp;интерактивных сценариев.</p>
+        </div>
+        <div>
+          <h2 class="clinic-footer__heading">Разделы</h2>
+          <ul class="clinic-footer__list">
+            <li><a class="clinic-footer__link" href="index.html">Главная</a></li>
+            <li><a class="clinic-footer__link" href="directions.html">Направления</a></li>
+            <li><a class="clinic-footer__link" href="prices.html">Прайс-лист и смета</a></li>
+            <li><a class="clinic-footer__link" href="doctors.html">Команда врачей</a></li>
+            <li><a class="clinic-footer__link" href="cases.html">Клинические случаи</a></li>
+            <li><a class="clinic-footer__link" href="visit.html">Первый визит</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="clinic-footer__heading">Направления</h2>
+          <ul class="clinic-footer__list">
+            <li><a class="clinic-footer__link" href="directions.html#microscope-care">Терапия под микроскопом</a></li>
+            <li><a class="clinic-footer__link" href="directions.html#implants-prosthetics">Имплантация</a></li>
+            <li><a class="clinic-footer__link" href="directions.html#orthodontics">Ортодонтия</a></li>
+            <li><a class="clinic-footer__link" href="directions.html#hygiene-prevention">Гигиена</a></li>
+            <li><a class="clinic-footer__link" href="directions.html#pediatric-care">Детский приём</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="clinic-footer__heading">Контакты (демо)</h2>
+          <p class="clinic-footer__meta">Санкт-Петербург<br>Вересковый переулок, д.&nbsp;8<br><a class="clinic-footer__link" href="tel:+78126402814">+7 (812) 640-28-14</a><br><a class="clinic-footer__link" href="mailto:hello@veresk-demo.ru">hello@veresk-demo.ru</a><br>Пн–Сб, 09:00–20:30</p>
+        </div>
+      </div>
+
+      <div class="clinic-footer__bottom">
+        <p class="clinic-footer__disclaimer">Демонстрационный макет для портфолио — Yabl1ch Studio. Все имена, контакты, адреса и реквизиты вымышлены.</p>
+        <p class="clinic-footer__copy">© 2026 Вереск · Yabl1ch Studio</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/vendor/lenis.min.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Прайс-лист и смета визита — Вереск</title>
+  <meta name="description" content="Прозрачный прайс-лист стоматологии Вереск с живым поиском по кодам услуг, фильтром по направлениям и расчётом предварительной сметы.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Spectral:ital,wght@0,500;0,600;1,400&display=swap">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+  <a class="skip-link visually-hidden" href="#main-content">Перейти к содержанию</a>
+
+  <header class="clinic-bar">
+    <div class="page-shell clinic-bar__inner">
+      <a class="clinic-bar__brand" href="index.html">
+        <span class="clinic-bar__mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M12 4v16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M12 8.5c-2.6-.4-4.3-1.8-4.7-4 2.6.4 4.3 1.8 4.7 4Z" fill="#a8beaf"/>
+            <path d="M12 12c2.6-.4 4.3-1.8 4.7-4-2.6.4-4.3 1.8-4.7 4Z" fill="#ece7dc"/>
+            <path d="M12 15.8c-2.8-.4-4.6-1.9-5-4.2 2.8.4 4.6 1.9 5 4.2Z" fill="#c7a982"/>
+          </svg>
+        </span>
+        <span>
+          <span class="clinic-bar__wordmark">Вереск</span>
+          <span class="clinic-bar__sub">Стоматология · демо</span>
+        </span>
+      </a>
+
+      <nav class="clinic-bar__nav" id="primary-nav" aria-label="Основная навигация">
+        <a class="clinic-bar__link" href="index.html">Клиника</a>
+        <a class="clinic-bar__link" href="directions.html">Направления</a>
+        <a class="clinic-bar__link clinic-bar__link--active" href="prices.html" aria-current="page">Прайс-лист</a>
+        <a class="clinic-bar__link" href="doctors.html">Врачи</a>
+        <a class="clinic-bar__link" href="cases.html">Случаи</a>
+        <a class="clinic-bar__link" href="visit.html">Визит</a>
+      </nav>
+
+      <div class="clinic-bar__actions">
+        <a class="clinic-bar__phone" href="tel:+78126402814">+7 (812) 640-28-14</a>
+        <a class="clinic-bar__book" href="index.html#appointment">Выбрать время</a>
+        <button class="clinic-bar__toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Открыть меню">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="folio-lead" id="ledger-lead">
+      <div class="page-shell">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+          <a href="index.html">Клиника</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Прайс-лист</span>
+        </nav>
+        <div class="folio-lead__grid">
+          <h1 class="folio-lead__title">Прайс-лист и смета</h1>
+          <p class="folio-lead__aside">Находите позиции по&nbsp;названию или коду, фильтруйте отделения и&nbsp;добавляйте нужные строки в&nbsp;боковую смету. Список сохраняется в&nbsp;браузере и&nbsp;переносится в&nbsp;форму записи.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="ledger-section" id="tariff-search">
+      <div class="page-shell ledger-layout">
+        <div>
+          <search>
+            <div class="filter-bar">
+              <div class="search-row">
+                <div class="form-field">
+                  <label class="form-label" for="price-search">Поиск по названию, описанию или коду</label>
+                  <input class="form-input" id="price-search" type="search" placeholder="Например: микроскоп, K-01 или коронка" autocorrect="off" autocapitalize="none" spellcheck="false">
+                </div>
+                <button class="btn-secondary" type="button" id="price-reset-btn">Сбросить</button>
+              </div>
+              <div class="filter-pills" role="group" aria-label="Фильтр по направлениям">
+                <button class="filter-pill" type="button" data-category="all" aria-pressed="true">Все позиции</button>
+                <button class="filter-pill" type="button" data-category="diagnostics" aria-pressed="false">Диагностика</button>
+                <button class="filter-pill" type="button" data-category="therapy" aria-pressed="false">Терапия</button>
+                <button class="filter-pill" type="button" data-category="hygiene" aria-pressed="false">Гигиена</button>
+                <button class="filter-pill" type="button" data-category="surgery" aria-pressed="false">Хирургия</button>
+                <button class="filter-pill" type="button" data-category="ortho" aria-pressed="false">Ортодонтия</button>
+                <button class="filter-pill" type="button" data-category="prosthetics" aria-pressed="false">Ортопедия</button>
+                <button class="filter-pill" type="button" data-category="pediatric" aria-pressed="false">Детям</button>
+              </div>
+              <p class="filter-count" id="price-count" aria-live="polite">Найдено: 24&nbsp;позиции</p>
+            </div>
+          </search>
+
+          <div class="ledger-wrap ledger-wrap--scroll" tabindex="0" role="region" aria-labelledby="price-table-caption">
+            <table class="ledger" id="price-table">
+              <caption id="price-table-caption">Реестр услуг клиники «Вереск» (демонстрационные цены)</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Код</th>
+                  <th scope="col">Процедура</th>
+                  <th scope="col">Время</th>
+                  <th scope="col" style="text-align: end;">Цена</th>
+                  <th scope="col" style="text-align: end;">Смета</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr data-code="D-01" data-category="diagnostics" data-name="Первичная консультация и разбор КТ" data-price="2900" data-minutes="60">
+                  <td class="ledger__code">D-01</td>
+                  <th class="ledger__service" scope="row">Первичная консультация и разбор КТ<span class="ledger__sub">Осмотр, фотопротокол и письменный план лечения</span></th>
+                  <td class="ledger__duration">60 мин</td>
+                  <td class="ledger__price">2&nbsp;900&nbsp;₽</td>
+                  <td class="ledger__action-cell"><button class="ledger__add-btn" type="button" aria-pressed="false">В смету</button></td>
+                </tr>
+                <tr data-code="D-02" data-category="diagnostics" data-name="КЛКТ двух челюстей" data-price="4400" data-minutes="15">
+                  <td class="ledger__code">D-02</td>
+                  <th class="ledger__service" scope="row">КЛКТ двух челюстей<span class="ledger__sub">Трёхмерный снимок с записью на носитель</span></th>
+                  <td class="ledger__duration">15 мин</td>
+                  <td class="ledger__price">4&nbsp;400&nbsp;₽</td>
+                  <td class="ledger__action-cell"><button class="ledger__add-btn" type="button" aria-pressed="false">В смету</button></td>
+                </tr>
+                <tr data-code="D-03" data-category="diagnostics" data-name="Прицельный снимок зуба" data-price="750" data-minutes="10">
+                  <td class="ledger__code">D-03</td>
+                  <th class="ledger__service" scope="row">Прицельный снимок зуба<span class="ledger__sub">Контроль корня или пломбирования канала</span></th>
+                  <td class="ledger__duration">10 мин</td>
+                  <td class="ledger__price">750&nbsp;₽</td>
+                  <td class="ledger__action-cell"><button class="ledger__add-btn" type="button" aria-pressed="false">В смету</button></td>
+                </tr>
+                <tr data-code="T-01" data-category="therapy" data-name="Лечение кариеса с изоляцией и оптикой" data-price="9800" data-minutes="75">
+                  <td class="ledger__code">T-01</td>
+                  <th class="ledger__service" scope="row">Лечение кариеса с изоляцией и оптикой<span class="ledger__sub">Коффердам, анестезия, анатомическая пломба</span></th>
+                  <td class="ledger__duration">75 мин</td>
+                  <td class="ledger__price">9&nbsp;800&nbsp;₽</td>
+                  <td class="ledger__action-cell"><button class="ledger__add-btn" type="button" aria-pressed="false">В смету</button></td>
+                </tr>
+                <tr data-code="T-02" data-category="therapy" data-name="Реставрация фронтального зуба" data-price="14500" data-minutes="90">
+                  <td class="ledger__code">T-02</td>
+                  <th class="ledger__service" scope="row">Реставрация фронтального зуба<span class="ledger__sub">Подбор прозрачности эмали при дневном свете</span></th>
+                  <td class="ledger__duration">90 мин</td>
+                  <td class="ledger__price">14&nbsp;500&nbsp;₽</td>
+                  <td class="ledger__action-cell"><button class="ledger__add-btn" type="button" aria-pressed="false">В смету</button></td>
+                </tr>
+                <tr data-code="T-03" data-category="therapy" data-name="Эндодонтическое лечение 1 канала под микроскопом" data-price="11200" data-minutes="90">
+                  <td class="ledger__code">T-03</td>
+                  <th class="ledger__service" scope="row">Лечение 1 канала под микроскопом<span class="ledger__sub">Механическая обработка, промывание, герметичная обтурация</span></th>
+                  <td class="ledger__duration">90 мин</td>
+                  <td class="ledger__price">11&nbsp;200&nbsp;₽</td>
+                  <td class="ledger__action-cell"><button class="ledger__add-btn" type="button" aria-pressed="false">В смету</button></td>
+                </tr>
+                <tr data-code="T-04" data-category="therapy" data-name="Повторное перелечивание канала (сложное)" data-price="16400" data-minutes="120">
+                  <td class="ledger__code">T-04</td>
+                  <th class="ledger__service" scope="row">Повторное перелечивание канала<span class="ledger__sub">Распломбировка под увеличением и ревизия стенок</span></th>
+                  <td class="ledger__duration">120 мин</td>
+                  <td class="ledger__price">16&nbsp;400&nbsp;₽</td>
+                  <td class="ledger__action-cell"><button class="ledger__add-btn" type="button" aria-pressed="false">В смету</button></td>
+                </tr>
+                <tr data-code="T-05" data-category="therapy" data-name="Восстановление культи зуба стекловолокном" data-price="6300" data-minutes="45">
+                  <td class="ledger__code">T-05</td>
+                  <th class="ledger__service" scope="row">Восстановление культи стекловолокном<span class="ledger__sub">Подготовка зуба перед коронкой</span></th>
+                  <td class="ledger__duration">45 мин</td>
+                  <td class="ledger__price">6&nbsp;300&nbsp;₽</td>
+                  <td class="ledger__action-cell"><button class="ledger__add-btn" type="button" aria-pressed="false">В смету</button></td>
+                </tr>
+                <tr data-code="H-01" data-category="hygiene" data-name="Профессиональная гигиена с эритритолом" data-price="7800" data-minutes="60">
+                  <td class="ledger__code">H-01</td>
+                  <th class="ledger__service" scope="row">Профессиональная гигиена с эритритолом<span class="ledger__sub">Удаление биоплёнки тёплым раствором, полировка</span></th>
+                  <td class="ledger__duration">60 мин</td>
+                  <td class="ledger__price">7&nbsp;800&nbsp;₽</td>
+                  <td class="ledger__action-cell"><button class="ledger__add-btn" type="button" aria-pressed="false">В смету</button></td>
+                </tr>
+                <tr data-code="H-02" data-category="hygiene" data-name="Снятие плотных отложений и полировка" data-price="5400" data-minutes="45">
+                  <td class="ledger__code">H-02</td>
+                  <th class="ledger__service" scope="row">Снятие плотных отложений и полировка<span class="ledger__sub">Ультразвук и пасты низкой абразивности</span></th>
+                  <td class="ledger__duration">45 мин</td>
+                  <td class="ledger__price">5&nbsp;400&nbsp;₽</td>
+                  <td class="ledger__action-cell"><button class="ledger__add-btn" type="button" aria-pressed="false">В смету</button></td>
+                </tr>
+                <tr data-code="H-03" data-category="hygiene" data-name="Обучение домашнему уходу" data-price="2600" data-minutes="30">
+                  <td class="ledger__code">H-03</td>
+                  <th class="ledger__service" scope="row">Обучение домашнему уходу<span class="ledger__sub">Индикация налёта и подбор ёршиков под промежутки</span></th>
+                  <td class="ledger__duration">30 мин</td>
+                  <td class="ledger__price">2&nbsp;600&nbsp;₽</td>
+                  <td class="ledger__action-cell"><button class="ledger__add-btn" type="button" aria-pressed="false">В смету</button></td>
+                </tr>
+                <tr data-code="H-04" data-category="hygiene" data-name="Реминерализующее покрытие" data-price="3200" data-minutes="25">
+                  <td class="ledger__code">H-04</td>
+                  <th class="ledger__service" scope="row">Реминерализующее покрытие<span class="ledger__sub">Снижение чувствительности эмали</span></th>
+                  <td class="ledger__duration">25 мин</td>
+                  <td class="ledger__price">3&nbsp;200&nbsp;₽</td>
+                  <td class="ledger__action-cell"><button class="ledger__add-btn" type="button" aria-pressed="false">В смету</button></td>
+                </tr>
+                <tr data-code="S-01" data-category="surgery" data-name="Удаление зуба простое" data-price="6200" data-minutes="40">
+                  <td class="ledger__code">S-01</td>
+                  <th class="ledger__service" scope="row">Удаление зуба простое<span class="ledger__sub">Бережное извлечение с сохранением костной лунки</span></th>
+                  <td class="ledger__duration">40 мин</td>
+                  <td class="ledger__price">6&nbsp;200&nbsp;₽</td>
+                  <td class="ledger__action-cell"><button class="ledger__add-btn" type="button" aria-pressed="false">В смету</button></td>
+                </tr>
+                <tr data-code="S-02" data-category="surgery" data-name="Удаление ретинированного зуба мудрости" data-price="14800" data-minutes="75">
+                  <td class="ledger__code">S-02</td>
+                  <th class="ledger__service" scope="row">Удаление ретинированного зуба мудрости<span class="ledger__sub">Сегментация, швы и контрольный осмотр</span></th>
+                  <td class="ledger__duration">75 мин</td>
+                  <td class="ledger__price">14&nbsp;800&nbsp;₽</td>
+                  <td class="ledger__action-cell"><button class="ledger__add-btn" type="button" aria-pressed="false">В смету</button></td>
+                </tr>
+                <tr data-code="S-03" data-category="surgery" data-name="Установка дентального имплантата" data-price="46500" data-minutes="60">
+                  <td class="ledger__code">S-03</td>
+                  <th class="ledger__service" scope="row">Установка дентального имплантата<span class="ledger__sub">Хирургический этап по навигационному шаблону</span></th>
+                  <td class="ledger__duration">60 мин</td>
+                  <td class="ledger__price">46&nbsp;500&nbsp;₽</td>
+                  <td class="ledger__action-cell"><button class="ledger__add-btn" type="button" aria-pressed="false">В смету</button></td>
+                </tr>
+                <tr data-code="S-04" data-category="surgery" data-name="Закрытый синус-лифтинг" data-price="28000" data-minutes="60">
+                  <td class="ledger__code">S-04</td>
+                  <th class="ledger__service" scope="row">Закрытый синус-лифтинг<span class="ledger__sub">Аккуратное увеличение объёма кости верхней челюсти</span></th>
+                  <td class="ledger__duration">60 мин</td>
+                  <td class="ledger__price">28&nbsp;000&nbsp;₽</td>
+                  <td class="ledger__action-cell"><button class="ledger__add-btn" type="button" aria-pressed="false">В смету</button></td>
+                </tr>
+                <tr data-code="O-01" data-category="ortho" data-name="Диагностический пакет ортодонта" data-price="8900" data-minutes="60">
+                  <td class="ledger__code">O-01</td>
+                  <th class="ledger__service" scope="row">Диагностический пакет ортодонта<span class="ledger__sub">Фотопротокол, 3D-сканирование, расчёт модели</span></th>
+                  <td class="ledger__duration">60 мин</td>
+                  <td class="ledger__price">8&nbsp;900&nbsp;₽</td>
+                  <td class="ledger__action-cell"><button class="ledger__add-btn" type="button" aria-pressed="false">В смету</button></td>
+                </tr>
+                <tr data-code="O-02" data-category="ortho" data-name="Самолигирующая брекет-система (1 челюсть)" data-price="58000" data-minutes="90">
+                  <td class="ledger__code">O-02</td>
+                  <th class="ledger__service" scope="row">Самолигирующая брекет-система (1 челюсть)<span class="ledger__sub">Фиксация аппаратуры и выдача набора для ухода</span></th>
+                  <td class="ledger__duration">90 мин</td>
+                  <td class="ledger__price">58&nbsp;000&nbsp;₽</td>
+                  <td class="ledger__action-cell"><button class="ledger__add-btn" type="button" aria-pressed="false">В смету</button></td>
+                </tr>
+                <tr data-code="O-03" data-category="ortho" data-name="Плановый визит и коррекция дуги" data-price="5600" data-minutes="35">
+                  <td class="ledger__code">O-03</td>
+                  <th class="ledger__service" scope="row">Плановый визит и коррекция дуги<span class="ledger__sub">Активация раз в 5–8 недель</span></th>
+                  <td class="ledger__duration">35 мин</td>
+                  <td class="ledger__price">5&nbsp;600&nbsp;₽</td>
+                  <td class="ledger__action-cell"><button class="ledger__add-btn" type="button" aria-pressed="false">В смету</button></td>
+                </tr>
+                <tr data-code="P-01" data-category="prosthetics" data-name="Керамическая коронка на диоксиде циркония" data-price="38500" data-minutes="60">
+                  <td class="ledger__code">P-01</td>
+                  <th class="ledger__service" scope="row">Коронка на диоксиде циркония<span class="ledger__sub">Снятие оптического слепка, примерка и фиксация</span></th>
+                  <td class="ledger__duration">60 мин</td>
+                  <td class="ledger__price">38&nbsp;500&nbsp;₽</td>
+                  <td class="ledger__action-cell"><button class="ledger__add-btn" type="button" aria-pressed="false">В смету</button></td>
+                </tr>
+                <tr data-code="P-02" data-category="prosthetics" data-name="Керамический винир с моделированием" data-price="44000" data-minutes="90">
+                  <td class="ledger__code">P-02</td>
+                  <th class="ledger__service" scope="row">Керамический винир с моделированием<span class="ledger__sub">Примерка будущей формы до препарирования эмали</span></th>
+                  <td class="ledger__duration">90 мин</td>
+                  <td class="ledger__price">44&nbsp;000&nbsp;₽</td>
+                  <td class="ledger__action-cell"><button class="ledger__add-btn" type="button" aria-pressed="false">В смету</button></td>
+                </tr>
+                <tr data-code="K-01" data-category="pediatric" data-name="Адаптационный детский приём" data-price="3400" data-minutes="45">
+                  <td class="ledger__code">K-01</td>
+                  <th class="ledger__service" scope="row">Адаптационный детский приём<span class="ledger__sub">Знакомство с врачом и мягкий осмотр без спешки</span></th>
+                  <td class="ledger__duration">45 мин</td>
+                  <td class="ledger__price">3&nbsp;400&nbsp;₽</td>
+                  <td class="ledger__action-cell"><button class="ledger__add-btn" type="button" aria-pressed="false">В смету</button></td>
+                </tr>
+                <tr data-code="K-02" data-category="pediatric" data-name="Герметизация фиссур постоянного зуба" data-price="3900" data-minutes="30">
+                  <td class="ledger__code">K-02</td>
+                  <th class="ledger__service" scope="row">Герметизация фиссур постоянного зуба<span class="ledger__sub">Защита жевательной поверхности сразу после прорезывания</span></th>
+                  <td class="ledger__duration">30 мин</td>
+                  <td class="ledger__price">3&nbsp;900&nbsp;₽</td>
+                  <td class="ledger__action-cell"><button class="ledger__add-btn" type="button" aria-pressed="false">В смету</button></td>
+                </tr>
+                <tr data-code="K-03" data-category="pediatric" data-name="Лечение кариеса молочного зуба" data-price="6100" data-minutes="45">
+                  <td class="ledger__code">K-03</td>
+                  <th class="ledger__service" scope="row">Лечение кариеса молочного зуба<span class="ledger__sub">Бережная обработка и цветная или белая пломба по выбору</span></th>
+                  <td class="ledger__duration">45 мин</td>
+                  <td class="ledger__price">6&nbsp;100&nbsp;₽</td>
+                  <td class="ledger__action-cell"><button class="ledger__add-btn" type="button" aria-pressed="false">В смету</button></td>
+                </tr>
+                <tr id="price-empty-row" hidden>
+                  <td class="ledger__empty" colspan="5">По этому запросу ничего не нашлось. Попробуйте другое слово или нажмите «Сбросить».</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <aside class="estimate-panel" id="visit-estimate" aria-live="polite">
+          <h2 class="estimate-panel__title">Смета визита</h2>
+          <p class="estimate-panel__empty" id="estimate-empty">Добавьте процедуры кнопкой «В смету» в&nbsp;таблице слева, чтобы прикинуть сумму и&nbsp;общую длительность.</p>
+          <ul class="estimate-list" id="estimate-list" hidden></ul>
+          <div class="estimate-panel__total-row">
+            <span class="estimate-panel__total-label">Итого</span>
+            <span class="estimate-panel__total-sum" id="estimate-sum">0&nbsp;₽</span>
+          </div>
+          <p class="estimate-panel__duration" id="estimate-duration">Длительность: 0 мин</p>
+          <div class="estimate-panel__actions">
+            <a class="btn-primary" id="estimate-book-link" href="index.html#appointment" hidden>Перенести смету в запись</a>
+            <button class="btn-secondary" type="button" id="estimate-copy" disabled>Скопировать список</button>
+            <button class="btn-quiet" type="button" id="estimate-clear" disabled>Очистить смету</button>
+          </div>
+          <p class="estimate-panel__feedback" id="estimate-feedback" role="status"></p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="booking-strip" id="billing-notes">
+      <div class="page-shell booking-strip__inner reveal-item">
+        <div>
+          <h2 class="booking-strip__title">Оплата этапами, без аванса за весь план</h2>
+          <p class="booking-strip__note">Каждый визит закрывается отдельно после подписания акта. В клинике выдаём справку для налогового вычета (в рабочей версии).</p>
+        </div>
+        <a class="btn-secondary" href="visit.html">Подготовка к первому приёму</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="clinic-footer">
+    <div class="page-shell">
+      <div class="clinic-footer__grid">
+        <div>
+          <p class="clinic-footer__wordmark">Вереск</p>
+          <p class="clinic-footer__desc">Частная стоматологическая клиника в&nbsp;светлой редакционной эстетике. Вымышленный бренд, собранный для демонстрации архитектуры, типографики и&nbsp;интерактивных сценариев.</p>
+        </div>
+        <div>
+          <h2 class="clinic-footer__heading">Разделы</h2>
+          <ul class="clinic-footer__list">
+            <li><a class="clinic-footer__link" href="index.html">Главная</a></li>
+            <li><a class="clinic-footer__link" href="directions.html">Направления</a></li>
+            <li><a class="clinic-footer__link" href="prices.html">Прайс-лист и смета</a></li>
+            <li><a class="clinic-footer__link" href="doctors.html">Команда врачей</a></li>
+            <li><a class="clinic-footer__link" href="cases.html">Клинические случаи</a></li>
+            <li><a class="clinic-footer__link" href="visit.html">Первый визит</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="clinic-footer__heading">Направления</h2>
+          <ul class="clinic-footer__list">
+            <li><a class="clinic-footer__link" href="directions.html#microscope-care">Терапия под микроскопом</a></li>
+            <li><a class="clinic-footer__link" href="directions.html#implants-prosthetics">Имплантация</a></li>
+            <li><a class="clinic-footer__link" href="directions.html#orthodontics">Ортодонтия</a></li>
+            <li><a class="clinic-footer__link" href="directions.html#hygiene-prevention">Гигиена</a></li>
+            <li><a class="clinic-footer__link" href="directions.html#pediatric-care">Детский приём</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="clinic-footer__heading">Контакты (демо)</h2>
+          <p class="clinic-footer__meta">Санкт-Петербург<br>Вересковый переулок, д.&nbsp;8<br><a class="clinic-footer__link" href="tel:+78126402814">+7 (812) 640-28-14</a><br><a class="clinic-footer__link" href="mailto:hello@veresk-demo.ru">hello@veresk-demo.ru</a><br>Пн–Сб, 09:00–20:30</p>
+        </div>
+      </div>
+
+      <div class="clinic-footer__bottom">
+        <p class="clinic-footer__disclaimer">Демонстрационный макет для портфолио — Yabl1ch Studio. Все имена, контакты, адреса и реквизиты вымышлены.</p>
+        <p class="clinic-footer__copy">© 2026 Вереск · Yabl1ch Studio</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/vendor/lenis.min.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
+</body>
+</html>

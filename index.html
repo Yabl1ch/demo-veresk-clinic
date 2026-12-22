@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Вереск — частная стоматологическая клиника</title>
+  <meta name="description" content="Спокойная стоматология в Санкт-Петербурге: лечение под микроскопом, имплантация, ортодонтия, гигиена и детские приёмы. Демонстрационный макет.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Spectral:ital,wght@0,500;0,600;1,400&display=swap">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+  <a class="skip-link visually-hidden" href="#main-content">Перейти к содержанию</a>
+
+  <header class="clinic-bar">
+    <div class="page-shell clinic-bar__inner">
+      <a class="clinic-bar__brand" href="index.html">
+        <span class="clinic-bar__mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M12 4v16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M12 8.5c-2.6-.4-4.3-1.8-4.7-4 2.6.4 4.3 1.8 4.7 4Z" fill="#a8beaf"/>
+            <path d="M12 12c2.6-.4 4.3-1.8 4.7-4-2.6.4-4.3 1.8-4.7 4Z" fill="#ece7dc"/>
+            <path d="M12 15.8c-2.8-.4-4.6-1.9-5-4.2 2.8.4 4.6 1.9 5 4.2Z" fill="#c7a982"/>
+          </svg>
+        </span>
+        <span>
+          <span class="clinic-bar__wordmark">Вереск</span>
+          <span class="clinic-bar__sub">Стоматология · демо</span>
+        </span>
+      </a>
+
+      <nav class="clinic-bar__nav" id="primary-nav" aria-label="Основная навигация">
+        <a class="clinic-bar__link clinic-bar__link--active" href="index.html" aria-current="page">Клиника</a>
+        <a class="clinic-bar__link" href="directions.html">Направления</a>
+        <a class="clinic-bar__link" href="prices.html">Прайс-лист</a>
+        <a class="clinic-bar__link" href="doctors.html">Врачи</a>
+        <a class="clinic-bar__link" href="cases.html">Случаи</a>
+        <a class="clinic-bar__link" href="visit.html">Визит</a>
+      </nav>
+
+      <div class="clinic-bar__actions">
+        <a class="clinic-bar__phone" href="tel:+78126402814">+7 (812) 640-28-14</a>
+        <a class="clinic-bar__book" href="#appointment">Выбрать время</a>
+        <button class="clinic-bar__toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Открыть меню">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="opening" id="opening">
+      <div class="page-shell opening__grid">
+        <div class="opening__copy reveal-item">
+          <p class="eyebrow">Санкт-Петербург · Вересковый переулок, 8</p>
+          <h1 class="opening__title">Спокойная <em>медицина</em> для&nbsp;зубов без спешки</h1>
+          <p class="opening__summary">Мы выделяем на&nbsp;первый приём полный час. Снимаем КТ, разбираем снимки на&nbsp;экране рядом с&nbsp;креслом и&nbsp;составляем письменный план с&nbsp;фиксированной ценой каждого этапа. Без лишних назначений.</p>
+          <div class="opening__actions">
+            <a class="btn-primary" href="#appointment">Записаться на приём</a>
+            <a class="btn-secondary" href="prices.html">Открыть прайс-лист</a>
+          </div>
+
+          <form class="opening__quick-book" id="quick-booking-form" action="#appointment" method="get" aria-labelledby="quick-book-heading">
+            <p class="opening__quick-title" id="quick-book-heading">Быстрый переход к записи</p>
+            <div class="opening__quick-row">
+              <div class="form-field">
+                <label class="form-label" for="quick-dir">Повод визита</label>
+                <select class="form-select" id="quick-dir" name="quick_direction">
+                  <option value="Диагностика и снимок КТ">Осмотр и КТ</option>
+                  <option value="Терапия и микроскоп">Лечение под микроскопом</option>
+                  <option value="Гигиена и профилактика">Гигиена</option>
+                  <option value="Имплантация и хирургия">Имплантация</option>
+                  <option value="Ортодонтия">Прикус и элайнеры</option>
+                  <option value="Детский приём">Детский приём</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="quick-time">Удобное окно</label>
+                <select class="form-select" id="quick-time" name="quick_time">
+                  <option value="Утро (09:00–12:30)">Утро, 09:00–12:30</option>
+                  <option value="День (12:30–17:00)">День, 12:30–17:00</option>
+                  <option value="Вечер (17:00–20:30)">Вечер, 17:00–20:30</option>
+                </select>
+              </div>
+              <button class="btn-primary" type="submit">Перейти к форме записи</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="opening__media reveal-item" data-stagger="90">
+          <figure class="opening__frame">
+            <img class="opening__img" src="assets/img/cabinet-daylight.jpg" width="1248" height="832" alt="Светлый кабинет стоматологии с естественным дневным светом, креслом оттенка фарфора и дубовыми шкафами" fetchpriority="high">
+          </figure>
+          <div class="opening__caption-bar">
+            <p class="opening__caption-text">Дневной свет в&nbsp;каждом кабинете помогает точно подбирать оттенок керамики. Вместо холодных ламп — мягкие минеральные поверхности и&nbsp;тишина.</p>
+            <p class="opening__schedule-note">Пн–Сб · 09:00–20:30<br>Вс · по записи на КТ</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="disciplines" id="disciplines">
+      <div class="page-shell">
+        <div class="disciplines__header reveal-item">
+          <div>
+            <p class="eyebrow">Отделения клиники</p>
+            <h2 class="section-heading section-heading--wide">Пять профилей, один лечащий план</h2>
+          </div>
+          <p class="section-lead">Все врачи работают в&nbsp;общей карте пациента. Хирург видит ортопедическую цель заранее, а&nbsp;гигиенист ведёт график профилактики после окончания лечения.</p>
+        </div>
+
+        <div class="disciplines__grid">
+          <article class="discipline-feature reveal-item">
+            <figure class="discipline-feature__media">
+              <img class="discipline-feature__img" src="assets/img/microscope-detail.jpg" width="1152" height="864" alt="Стоматологический операционный микроскоп над фарфоровым лотком со стальными инструментами" loading="lazy">
+            </figure>
+            <div>
+              <p class="discipline-feature__code">T-01 / T-04 · Увеличение до 25×</p>
+              <h3 class="discipline-feature__title">Терапия и эндодонтия под микроскопом</h3>
+              <p class="discipline-feature__text">Оптика позволяет сохранить здоровые ткани зуба и&nbsp;заметить дополнительные каналы, невидимые без увеличения. Все манипуляции проводим в&nbsp;коффердаме с&nbsp;фотопротоколом этапов, чтобы пациент понимал, за&nbsp;что платит.</p>
+              <a class="btn-quiet" href="directions.html#microscope-care">Открыть раздел терапии</a>
+            </div>
+          </article>
+
+          <div class="discipline-list reveal-item" data-stagger="70">
+            <a class="discipline-row" href="directions.html#implants-prosthetics">
+              <span class="discipline-row__num">02</span>
+              <span>
+                <span class="discipline-row__title">Имплантация и керамика</span>
+                <span class="discipline-row__desc">Установка по&nbsp;хирургическому шаблону, коронки из&nbsp;диоксида циркония, работа с&nbsp;томографией.</span>
+              </span>
+              <span class="discipline-row__price">от 38&nbsp;500&nbsp;₽</span>
+            </a>
+            <a class="discipline-row" href="directions.html#orthodontics">
+              <span class="discipline-row__num">03</span>
+              <span>
+                <span class="discipline-row__title">Ортодонтия</span>
+                <span class="discipline-row__desc">Самолигирующие брекеты, капы и&nbsp;подготовка прикуса перед протезированием.</span>
+              </span>
+              <span class="discipline-row__price">от 8&nbsp;900&nbsp;₽</span>
+            </a>
+            <a class="discipline-row" href="directions.html#hygiene-prevention">
+              <span class="discipline-row__num">04</span>
+              <span>
+                <span class="discipline-row__title">Гигиена и пародонтология</span>
+                <span class="discipline-row__desc">Мягкий порошок на&nbsp;основе эритритола, контроль карманов, подбор домашнего ухода.</span>
+              </span>
+              <span class="discipline-row__price">от 5&nbsp;400&nbsp;₽</span>
+            </a>
+            <a class="discipline-row" href="directions.html#pediatric-care">
+              <span class="discipline-row__num">05</span>
+              <span>
+                <span class="discipline-row__title">Детский приём</span>
+                <span class="discipline-row__desc">Адаптация без принуждения, герметизация фиссур, бережное лечение молочных зубов.</span>
+              </span>
+              <span class="discipline-row__price">от 3&nbsp;400&nbsp;₽</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="space-note" id="space-standard">
+      <div class="page-shell space-note__grid">
+        <figure class="space-note__frame reveal-item">
+          <img class="space-note__img" src="assets/img/clinic-hall.jpg" width="1248" height="832" alt="Светлый коридор ожидания клиники с арочным проёмом, дубовой скамьёй и паркетом ёлочкой" loading="lazy">
+        </figure>
+        <div class="reveal-item" data-stagger="80">
+          <p class="eyebrow">Как устроен приём</p>
+          <h2 class="section-heading">Архитектура, снижающая тревожность до&nbsp;входа в&nbsp;кабинет</h2>
+          <p class="section-lead">Мы отказались от&nbsp;телевизоров в&nbsp;холле и&nbsp;резкого запаха антисептиков. Пациентов разделяем по&nbsp;времени, поэтому в&nbsp;галерее ожидания редко бывает больше двух человек.</p>
+          <div class="space-note__facts">
+            <div>
+              <p class="space-note__fact-label">Продолжительность</p>
+              <p class="space-note__fact-val">60 минут на первичный осмотр с&nbsp;разбором КТ</p>
+            </div>
+            <div>
+              <p class="space-note__fact-label">Фотопротокол</p>
+              <p class="space-note__fact-val">Снимки до и&nbsp;после лечения выдаём на&nbsp;почту</p>
+            </div>
+            <div>
+              <p class="space-note__fact-label">Стерилизация</p>
+              <p class="space-note__fact-val">Автоклавы класса B с&nbsp;маркировкой каждого пакета</p>
+            </div>
+            <div>
+              <p class="space-note__fact-label">Финансы</p>
+              <p class="space-note__fact-val">Поэтапная оплата строго по&nbsp;утверждённой смете</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="clinicians" id="clinicians">
+      <div class="page-shell">
+        <div class="clinicians__head reveal-item">
+          <div>
+            <p class="eyebrow">Команда (вымышленные профили)</p>
+            <h2 class="section-heading">Врачи ведут пациента до&nbsp;конца плана</h2>
+          </div>
+          <a class="btn-quiet" href="doctors.html">Смотреть всех 6 специалистов</a>
+        </div>
+
+        <div class="clinicians__grid">
+          <article class="doctor-plate reveal-item">
+            <div class="doctor-plate__top">
+              <img class="doctor-plate__avatar" src="assets/img/doctor-sorokina.jpg" width="72" height="72" alt="Елена Сорокина — главный врач, терапевт-эндодонтист" loading="lazy">
+              <span class="doctor-plate__exp">Стаж 14 лет<br>Вт · Чт · Сб</span>
+            </div>
+            <h3 class="doctor-plate__name">Елена Сорокина</h3>
+            <p class="doctor-plate__role">Главный врач, терапевт-эндодонтист</p>
+            <p class="doctor-plate__bio">Специализируется на&nbsp;сложном перелечивании каналов под операционным микроскопом и&nbsp;сохранении зубов, которые ранее предлагали удалить.</p>
+            <div class="doctor-plate__meta">
+              <p class="doctor-plate__days">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>
+                Ближайшее окно: Чт, 11:30
+              </p>
+              <div class="doctor-plate__actions">
+                <a class="btn-quiet" href="doctors.html#doctor-sorokina">Открыть расписание</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="doctor-plate reveal-item" data-stagger="60">
+            <div class="doctor-plate__top">
+              <img class="doctor-plate__avatar" src="assets/img/doctor-kravets.jpg" width="72" height="72" alt="Дмитрий Кравец — хирург-имплантолог" loading="lazy">
+              <span class="doctor-plate__exp">Стаж 11 лет<br>Пн · Ср · Пт</span>
+            </div>
+            <h3 class="doctor-plate__name">Дмитрий Кравец</h3>
+            <p class="doctor-plate__role">Хирург-имплантолог</p>
+            <p class="doctor-plate__bio">Проводит атравматичное удаление зубов мудрости, синус-лифтинг и&nbsp;установку имплантатов по&nbsp;цифровым навигационным шаблонам.</p>
+            <div class="doctor-plate__meta">
+              <p class="doctor-plate__days">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>
+                Ближайшее окно: Пт, 15:00
+              </p>
+              <div class="doctor-plate__actions">
+                <a class="btn-quiet" href="doctors.html#doctor-kravets">Открыть расписание</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="doctor-plate reveal-item" data-stagger="120">
+            <div class="doctor-plate__top">
+              <img class="doctor-plate__avatar" src="assets/img/doctor-belova.jpg" width="72" height="72" alt="Марина Белова — врач-ортодонт" loading="lazy">
+              <span class="doctor-plate__exp">Стаж 9 лет<br>Вт · Ср · Пт</span>
+            </div>
+            <h3 class="doctor-plate__name">Марина Белова</h3>
+            <p class="doctor-plate__role">Врач-ортодонт</p>
+            <p class="doctor-plate__bio">Работает с&nbsp;элайнерами и&nbsp;самолигирующими системами. Особое внимание уделяет суставу и&nbsp;стабильному положению зубов после снятия аппаратуры.</p>
+            <div class="doctor-plate__meta">
+              <p class="doctor-plate__days">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>
+                Ближайшее окно: Вт, 17:15
+              </p>
+              <div class="doctor-plate__actions">
+                <a class="btn-quiet" href="doctors.html#doctor-belova">Открыть расписание</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="tariff-excerpt" id="tariff-excerpt">
+      <div class="page-shell tariff-excerpt__wrap">
+        <div class="reveal-item">
+          <p class="eyebrow">Фрагмент прайс-листа</p>
+          <h2 class="section-heading">Понятные коды и&nbsp;цены без звёздочек</h2>
+          <p class="section-lead">В&nbsp;каждую позицию входят анестезия, коффердам и&nbsp;стерильный набор. Ниже — базовые ориентиры; полный реестр с&nbsp;поиском и&nbsp;сборкой сметы вынесен на&nbsp;отдельную страницу.</p>
+          <div style="margin-top: 24px;">
+            <a class="btn-secondary" href="prices.html">Собрать полную смету визита</a>
+          </div>
+        </div>
+
+        <div class="ledger-wrap reveal-item" data-stagger="70" tabindex="0" role="region" aria-labelledby="excerpt-caption">
+          <table class="ledger">
+            <caption id="excerpt-caption">Основные услуги клиники (демо-тарифы)</caption>
+            <thead>
+              <tr>
+                <th scope="col">Код</th>
+                <th scope="col">Процедура</th>
+                <th scope="col">Время</th>
+                <th scope="col" style="text-align: end;">Цена</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="ledger__code">D-01</td>
+                <th class="ledger__service" scope="row">Первичная консультация и разбор КТ</th>
+                <td class="ledger__duration">60 мин</td>
+                <td class="ledger__price">2&nbsp;900&nbsp;₽</td>
+              </tr>
+              <tr>
+                <td class="ledger__code">D-02</td>
+                <th class="ledger__service" scope="row">КЛКТ двух челюстей</th>
+                <td class="ledger__duration">15 мин</td>
+                <td class="ledger__price">4&nbsp;400&nbsp;₽</td>
+              </tr>
+              <tr>
+                <td class="ledger__code">H-01</td>
+                <th class="ledger__service" scope="row">Гигиена с порошком на основе эритритола</th>
+                <td class="ledger__duration">60 мин</td>
+                <td class="ledger__price">7&nbsp;800&nbsp;₽</td>
+              </tr>
+              <tr>
+                <td class="ledger__code">T-01</td>
+                <th class="ledger__service" scope="row">Лечение кариеса с изоляцией и оптикой</th>
+                <td class="ledger__duration">75 мин</td>
+                <td class="ledger__price">9&nbsp;800&nbsp;₽</td>
+              </tr>
+              <tr>
+                <td class="ledger__code">T-03</td>
+                <th class="ledger__service" scope="row">Лечение 1 корневого канала под микроскопом</th>
+                <td class="ledger__duration">90 мин</td>
+                <td class="ledger__price">11&nbsp;200&nbsp;₽</td>
+              </tr>
+              <tr>
+                <td class="ledger__code">S-03</td>
+                <th class="ledger__service" scope="row">Установка имплантата (хирургический этап)</th>
+                <td class="ledger__duration">60 мин</td>
+                <td class="ledger__price">46&nbsp;500&nbsp;₽</td>
+              </tr>
+              <tr>
+                <td class="ledger__code">P-01</td>
+                <th class="ledger__service" scope="row">Коронка из диоксида циркония</th>
+                <td class="ledger__duration">2 визита</td>
+                <td class="ledger__price">38&nbsp;500&nbsp;₽</td>
+              </tr>
+              <tr>
+                <td class="ledger__code">K-01</td>
+                <th class="ledger__service" scope="row">Адаптационный детский приём</th>
+                <td class="ledger__duration">45 мин</td>
+                <td class="ledger__price">3&nbsp;400&nbsp;₽</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="planner" id="treatment-calc">
+      <div class="page-shell planner__grid">
+        <div class="reveal-item">
+          <p class="eyebrow">Калькулятор плана</p>
+          <h2 class="section-heading">Оцените бюджет до&nbsp;очного осмотра</h2>
+          <p class="section-lead">Выберите основную задачу и&nbsp;добавьте нужную диагностику. Точную стоимость врач подтверждает после снимка, здесь — честный коридор цен по&nbsp;прайсу.</p>
+
+          <form class="planner__controls" id="planner-form" action="#appointment" method="get">
+            <fieldset class="planner__fieldset">
+              <legend class="planner__legend">1. Основная задача</legend>
+              <div class="choice-row">
+                <div class="choice-chip">
+                  <input class="choice-chip__input" type="radio" name="plan_goal" id="goal-hygiene" value="hygiene" data-label="Осмотр и гигиена" data-low="10700" data-high="10700" data-visits="1" data-scalable="false" data-direction="Гигиена и профилактика" checked>
+                  <label class="choice-chip__label" for="goal-hygiene">Осмотр и гигиена</label>
+                </div>
+                <div class="choice-chip">
+                  <input class="choice-chip__input" type="radio" name="plan_goal" id="goal-caries" value="caries" data-label="Лечение кариеса" data-low="9800" data-high="13400" data-visits="1" data-scalable="true" data-unit-label="2. Сколько зубов нужно вылечить" data-direction="Терапия и микроскоп">
+                  <label class="choice-chip__label" for="goal-caries">Кариес</label>
+                </div>
+                <div class="choice-chip">
+                  <input class="choice-chip__input" type="radio" name="plan_goal" id="goal-endo" value="endo" data-label="Каналы под микроскопом" data-low="11200" data-high="16400" data-visits="2" data-scalable="true" data-unit-label="2. Сколько каналов в плане" data-direction="Терапия и микроскоп">
+                  <label class="choice-chip__label" for="goal-endo">Каналы под микроскопом</label>
+                </div>
+                <div class="choice-chip">
+                  <input class="choice-chip__input" type="radio" name="plan_goal" id="goal-implant" value="implant" data-label="Имплантат + коронка" data-low="85000" data-high="96000" data-visits="3" data-scalable="true" data-unit-label="2. Количество имплантатов" data-direction="Имплантация и хирургия">
+                  <label class="choice-chip__label" for="goal-implant">Имплантат и коронка</label>
+                </div>
+                <div class="choice-chip">
+                  <input class="choice-chip__input" type="radio" name="plan_goal" id="goal-kids" value="kids" data-label="Детский приём и герметизация" data-low="7300" data-high="9500" data-visits="1" data-scalable="false" data-direction="Детский приём">
+                  <label class="choice-chip__label" for="goal-kids">Детский приём</label>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="planner__fieldset" id="planner-units-wrap" hidden>
+              <div class="range-field__head">
+                <legend class="planner__legend" style="margin: 0;">2. Количество</legend>
+                <output class="range-field__output" id="planner-units-val" for="planner-units">1&nbsp;шт.</output>
+              </div>
+              <input class="range-field__input" type="range" id="planner-units" name="plan_units" min="1" max="4" step="1" value="1">
+            </fieldset>
+
+            <fieldset class="planner__fieldset">
+              <legend class="planner__legend">3. Дополнительные пункты</legend>
+              <div class="check-stack">
+                <label class="check-tile">
+                  <input class="check-tile__input" type="checkbox" name="plan_extra" value="ct" data-label="КЛКТ двух челюстей" data-price="4400" data-visits="0">
+                  <span class="check-tile__text">
+                    <span>КЛКТ двух челюстей</span>
+                    <span class="check-tile__price">+ 4&nbsp;400&nbsp;₽</span>
+                  </span>
+                </label>
+                <label class="check-tile">
+                  <input class="check-tile__input" type="checkbox" name="plan_extra" value="spot" data-label="Прицельный снимок" data-price="750" data-visits="0">
+                  <span class="check-tile__text">
+                    <span>Прицельный снимок</span>
+                    <span class="check-tile__price">+ 750&nbsp;₽</span>
+                  </span>
+                </label>
+                <label class="check-tile">
+                  <input class="check-tile__input" type="checkbox" name="plan_extra" value="photo" data-label="Фотопротокол и сканы" data-price="8900" data-visits="1">
+                  <span class="check-tile__text">
+                    <span>Фотопротокол и сканы</span>
+                    <span class="check-tile__price">+ 8&nbsp;900&nbsp;₽</span>
+                  </span>
+                </label>
+                <label class="check-tile">
+                  <input class="check-tile__input" type="checkbox" name="plan_extra" value="remin" data-label="Реминерализующий курс" data-price="3200" data-visits="0">
+                  <span class="check-tile__text">
+                    <span>Реминерализующий курс</span>
+                    <span class="check-tile__price">+ 3&nbsp;200&nbsp;₽</span>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+          </form>
+        </div>
+
+        <aside class="planner__summary reveal-item" data-stagger="90" aria-live="polite">
+          <p class="planner__summary-label">Ориентировочная смета</p>
+          <p class="planner__total" id="planner-total">10&nbsp;700&nbsp;₽</p>
+          <p class="planner__term" id="planner-term">Ориентировочно 1&nbsp;визит · без скрытых доплат за расходники</p>
+          <ul class="planner__breakdown" id="planner-breakdown">
+            <li><span>Осмотр и гигиена</span><span class="mono-code">10&nbsp;700&nbsp;₽</span></li>
+          </ul>
+          <button class="btn-secondary btn-summary" type="button" id="planner-send-btn">Перенести расчёт в форму записи</button>
+          <p class="planner__disclaimer">Расчёт носит демонстрационный характер. Финальная смета фиксируется в&nbsp;бумажной и&nbsp;электронной карте после диагностики.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="booking" id="appointment">
+      <div class="page-shell booking__grid">
+        <div class="reveal-item">
+          <p class="eyebrow">Запись в клинику</p>
+          <h2 class="section-heading">Подберём время без&nbsp;долгих звонков</h2>
+          <p class="section-lead">Оставьте имя, телефон и&nbsp;удобный интервал. Администратор подтвердит запись в&nbsp;течение получаса в&nbsp;рабочие часы и&nbsp;подскажет, нужно&nbsp;ли взять старые снимки.</p>
+          <div class="booking__details">
+            <div>
+              <p class="booking__detail-title">Демо-адрес</p>
+              <p class="booking__detail-val">Санкт-Петербург, Вересковый переулок, д.&nbsp;8 (вымышленный адрес)</p>
+            </div>
+            <div>
+              <p class="booking__detail-title">Телефон стойки</p>
+              <p class="booking__detail-val"><a href="tel:+78126402814">+7 (812) 640-28-14</a></p>
+            </div>
+            <div>
+              <p class="booking__detail-title">Почта</p>
+              <p class="booking__detail-val"><a href="mailto:hello@veresk-demo.ru">hello@veresk-demo.ru</a></p>
+            </div>
+          </div>
+        </div>
+
+        <form class="appointment-form reveal-item" id="appointment-form" action="#appointment" method="post" novalidate data-stagger="80" aria-labelledby="appointment-form-heading">
+          <h3 class="visually-hidden" id="appointment-form-heading">Форма записи на приём</h3>
+          <div class="form-grid">
+            <div class="form-field">
+              <label class="form-label" for="client-name">Как к вам обращаться <span aria-hidden="true">*</span></label>
+              <input class="form-input" id="client-name" name="client_name" type="text" autocomplete="name" required enterkeyhint="next" aria-describedby="err-client-name">
+              <p class="form-error" id="err-client-name" data-error-for="client_name"></p>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="client-phone">Телефон <span aria-hidden="true">*</span></label>
+              <input class="form-input" id="client-phone" name="client_phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" required enterkeyhint="next" aria-describedby="err-client-phone">
+              <p class="form-error" id="err-client-phone" data-error-for="client_phone"></p>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="client-direction">Направление</label>
+              <select class="form-select" id="client-direction" name="direction">
+                <option value="Диагностика и снимок КТ">Диагностика и снимок КТ</option>
+                <option value="Терапия и микроскоп">Терапия и микроскоп</option>
+                <option value="Имплантация и хирургия">Имплантация и хирургия</option>
+                <option value="Ортодонтия">Ортодонтия</option>
+                <option value="Гигиена и профилактика">Гигиена и профилактика</option>
+                <option value="Детский приём">Детский приём</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="client-time">Удобное время</label>
+              <select class="form-select" id="client-time" name="preferred_time">
+                <option value="Утро (09:00–12:30)">Утро (09:00–12:30)</option>
+                <option value="День (12:30–17:00)">День (12:30–17:00)</option>
+                <option value="Вечер (17:00–20:30)">Вечер (17:00–20:30)</option>
+                <option value="Суббота">Суббота</option>
+              </select>
+            </div>
+
+            <div class="form-field form-field--full">
+              <label class="form-label" for="client-comment">Короткий комментарий или смета</label>
+              <textarea class="form-textarea" id="client-comment" name="comment" enterkeyhint="done" placeholder="Например: болит нижний зуб при холодном, есть снимок КТ полугодовой давности"></textarea>
+            </div>
+
+            <div class="form-field form-field--full">
+              <label class="form-consent">
+                <input type="checkbox" name="consent" required aria-describedby="err-consent">
+                <span>Понимаю, что форма работает в демонстрационном режиме: данные никуда не&nbsp;передаются и&nbsp;не&nbsp;сохраняются на&nbsp;сервере.</span>
+              </label>
+              <p class="form-error" id="err-consent" data-error-for="consent"></p>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn-primary" type="submit">Зафиксировать заявку</button>
+            <span class="form-hint">Ответ администратора в рабочей версии — до 30 минут</span>
+          </div>
+          <p class="form-status" id="appointment-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="clinic-footer">
+    <div class="page-shell">
+      <div class="clinic-footer__grid">
+        <div>
+          <p class="clinic-footer__wordmark">Вереск</p>
+          <p class="clinic-footer__desc">Частная стоматологическая клиника в&nbsp;светлой редакционной эстетике. Вымышленный бренд, собранный для демонстрации архитектуры, типографики и&nbsp;интерактивных сценариев.</p>
+        </div>
+        <div>
+          <h2 class="clinic-footer__heading">Разделы</h2>
+          <ul class="clinic-footer__list">
+            <li><a class="clinic-footer__link" href="index.html">Главная</a></li>
+            <li><a class="clinic-footer__link" href="directions.html">Направления</a></li>
+            <li><a class="clinic-footer__link" href="prices.html">Прайс-лист и смета</a></li>
+            <li><a class="clinic-footer__link" href="doctors.html">Команда врачей</a></li>
+            <li><a class="clinic-footer__link" href="cases.html">Клинические случаи</a></li>
+            <li><a class="clinic-footer__link" href="visit.html">Первый визит</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="clinic-footer__heading">Направления</h2>
+          <ul class="clinic-footer__list">
+            <li><a class="clinic-footer__link" href="directions.html#microscope-care">Терапия под микроскопом</a></li>
+            <li><a class="clinic-footer__link" href="directions.html#implants-prosthetics">Имплантация</a></li>
+            <li><a class="clinic-footer__link" href="directions.html#orthodontics">Ортодонтия</a></li>
+            <li><a class="clinic-footer__link" href="directions.html#hygiene-prevention">Гигиена</a></li>
+            <li><a class="clinic-footer__link" href="directions.html#pediatric-care">Детский приём</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="clinic-footer__heading">Контакты (демо)</h2>
+          <p class="clinic-footer__meta">Санкт-Петербург<br>Вересковый переулок, д.&nbsp;8<br><a class="clinic-footer__link" href="tel:+78126402814">+7 (812) 640-28-14</a><br><a class="clinic-footer__link" href="mailto:hello@veresk-demo.ru">hello@veresk-demo.ru</a><br>Пн–Сб, 09:00–20:30</p>
+        </div>
+      </div>
+
+      <div class="clinic-footer__bottom">
+        <p class="clinic-footer__disclaimer">Демонстрационный макет для портфолио — Yabl1ch Studio. Все имена, контакты, адреса и реквизиты вымышлены.</p>
+        <p class="clinic-footer__copy">© 2026 Вереск · Yabl1ch Studio</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/vendor/lenis.min.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
+</body>
+</html>

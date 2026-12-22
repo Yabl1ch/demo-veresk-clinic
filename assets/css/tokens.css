@@ -1,0 +1,38 @@
+:root {
+  --porcelain: #f6f3ed;
+  --chalk: #fbf9f5;
+  --limestone: #ece7dc;
+  --linen: #e4ded0;
+  --pine-ink: #1c2a26;
+  --pine-deep: #131e1b;
+  --slate-copy: #42504b;
+  --moss-muted: #56635d;
+  --hairline: #d3cbbd;
+  --hairline-strong: #b4aa98;
+  --field-edge: #7b7363;
+
+  --sage: #445f51;
+  --sage-deep: #2f453a;
+  --sage-wash: #dfe5df;
+  --sage-tint: #eef1ed;
+
+  --bronze: #876844;
+  --bronze-text: #725433;
+  --bronze-wash: #efe6d9;
+
+  --clay: #8a3f33;
+  --clay-wash: #f2e4e0;
+
+  --surface-shadow: 0 18px 42px rgba(28, 42, 38, 0.06);
+  --panel-shadow: 0 8px 24px rgba(28, 42, 38, 0.045);
+
+  --font-display: 'Spectral', Georgia, 'Times New Roman', serif;
+  --font-body: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', 'Consolas', monospace;
+
+  --ease-clinic: cubic-bezier(0.22, 1, 0.36, 1);
+  --shell-max: 1320px;
+  --gutter: clamp(18px, 4vw, 52px);
+  --radius-soft: 2px;
+  --radius-media: 4px;
+}
